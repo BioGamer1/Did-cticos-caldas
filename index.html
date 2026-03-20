@@ -1,0 +1,480 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Didacticos Caldas - La Magia de la Diversion</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;600;700;800;900&family=Rajdhani:wght@300;400;500;600;700&family=Exo+2:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Particle Background -->
+    <canvas id="particles"></canvas>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#inicio" class="nav-logo">
+                <span class="logo-dc">DC</span>
+                <span class="logo-text">Didacticos Caldas</span>
+            </a>
+            <button class="nav-toggle" id="navToggle" aria-label="Menu">
+                <span></span><span></span><span></span>
+            </button>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#inicio" class="nav-link">Inicio</a></li>
+                <li><a href="#catalogo" class="nav-link">Catalogo</a></li>
+                <li><a href="#nosotros" class="nav-link">Nosotros</a></li>
+                <li><a href="#contacto" class="nav-link">Contacto</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="inicio">
+        <div class="hero-content">
+            <div class="hero-badge">SOMOS FABRICANTES</div>
+            <h1 class="hero-title">
+                <span class="title-line-1">DIDACTICOS</span>
+                <span class="title-line-2">CALDAS</span>
+            </h1>
+            <p class="hero-subtitle">La Magia de la Diversion</p>
+            <p class="hero-description">Juegos de mesa artesanales fabricados con pasion en Manizales, Colombia. Diversion para toda la familia.</p>
+            <div class="hero-buttons">
+                <a href="#catalogo" class="btn btn-primary">
+                    <span>Ver Catalogo</span>
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+                </a>
+                <a href="https://wa.me/573012159802" target="_blank" class="btn btn-secondary">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+                    <span>WhatsApp</span>
+                </a>
+            </div>
+        </div>
+        <div class="hero-scroll">
+            <span>Desliza</span>
+            <div class="scroll-line"></div>
+        </div>
+    </section>
+
+    <!-- Catalog Section -->
+    <section class="catalog" id="catalogo">
+        <div class="section-header">
+            <span class="section-tag">NUESTROS PRODUCTOS</span>
+            <h2 class="section-title">Catalogo</h2>
+            <p class="section-subtitle">Juegos artesanales hechos en madera y materiales de alta calidad</p>
+        </div>
+
+        <!-- Category Filter -->
+        <div class="filter-bar">
+            <button class="filter-btn active" data-filter="all">Todos</button>
+            <button class="filter-btn" data-filter="mesa">Juegos de Mesa</button>
+            <button class="filter-btn" data-filter="dados">Juegos de Dados</button>
+            <button class="filter-btn" data-filter="destreza">Destreza</button>
+            <button class="filter-btn" data-filter="decorativo">Decorativos</button>
+        </div>
+
+        <!-- Products Grid -->
+        <div class="products-grid">
+            <!-- Parques Gigante -->
+            <div class="product-card" data-category="mesa">
+                <div class="product-image-container">
+                    <img src="img/productos/parques-gigante.jpg" alt="Parques Gigante" class="product-image" loading="lazy">
+                    <img src="img/productos/parques-gigante-2.jpg" alt="Parques Gigante vista lateral" class="product-image-hover" loading="lazy">
+                    <div class="product-badge">Popular</div>
+                </div>
+                <div class="product-info">
+                    <h3 class="product-name">Parques Gigante</h3>
+                    <p class="product-desc">Tablero octagonal gigante en madera con diseno de fauna colombiana. Incluye maletin portatil.</p>
+                    <div class="product-footer">
+                        <span class="product-tag">Juego de Mesa</span>
+                        <a href="https://wa.me/573012159802?text=Hola!%20Me%20interesa%20el%20Parques%20Gigante" target="_blank" class="product-btn">Consultar</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Parques Colombia -->
+            <div class="product-card" data-category="mesa">
+                <div class="product-image-container">
+                    <img src="img/productos/parques-colombia.jpg" alt="Parques Colombia" class="product-image" loading="lazy">
+                    <img src="img/productos/parques-colombia-2.jpg" alt="Parques Colombia vista 2" class="product-image-hover" loading="lazy">
+                    <div class="product-badge new">Nuevo</div>
+                </div>
+                <div class="product-info">
+                    <h3 class="product-name">Parques Colombia</h3>
+                    <p class="product-desc">Tablero de parques plegable con tematica de Colombia, paisajes y fauna. Formato libro portatil.</p>
+                    <div class="product-footer">
+                        <span class="product-tag">Juego de Mesa</span>
+                        <a href="https://wa.me/573012159802?text=Hola!%20Me%20interesa%20el%20Parques%20Colombia" target="_blank" class="product-btn">Consultar</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Ranas -->
+            <div class="product-card" data-category="destreza">
+                <div class="product-image-container">
+                    <img src="img/productos/ranas.jpg" alt="Juego de Ranas" class="product-image" loading="lazy">
+                    <img src="img/productos/ranas-2.jpg" alt="Juego de Ranas vista lateral" class="product-image-hover" loading="lazy">
+                    <div class="product-badge">Popular</div>
+                </div>
+                <div class="product-info">
+                    <h3 class="product-name">Ranas</h3>
+                    <p class="product-desc">Juego de ranas en caja de madera con ilustracion colorida. Clasico juego de punteria y destreza.</p>
+                    <div class="product-footer">
+                        <span class="product-tag">Destreza</span>
+                        <a href="https://wa.me/573012159802?text=Hola!%20Me%20interesa%20el%20Juego%20de%20Ranas" target="_blank" class="product-btn">Consultar</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Bendito 7 -->
+            <div class="product-card" data-category="dados">
+                <div class="product-image-container">
+                    <img src="img/productos/bendito7.jpg" alt="Bendito 7" class="product-image" loading="lazy">
+                    <img src="img/productos/bendito7-2.jpg" alt="Bendito 7 vista lateral" class="product-image-hover" loading="lazy">
+                    <div class="product-badge">Popular</div>
+                </div>
+                <div class="product-info">
+                    <h3 class="product-name">Bendito 7</h3>
+                    <p class="product-desc">Emocionante juego de dados en caja de madera. La suerte y la estrategia se combinan en cada ronda.</p>
+                    <div class="product-footer">
+                        <span class="product-tag">Juego de Dados</span>
+                        <a href="https://wa.me/573012159802?text=Hola!%20Me%20interesa%20Bendito%207" target="_blank" class="product-btn">Consultar</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Pinche 7 -->
+            <div class="product-card" data-category="dados">
+                <div class="product-image-container">
+                    <img src="img/productos/pinche7.jpg" alt="Pinche 7" class="product-image" loading="lazy">
+                    <img src="img/productos/pinche7-2.jpg" alt="Pinche 7 vista lateral" class="product-image-hover" loading="lazy">
+                    <div class="product-badge new">Nuevo</div>
+                </div>
+                <div class="product-info">
+                    <h3 class="product-name">Pinche 7</h3>
+                    <p class="product-desc">Version extrema del clasico juego de dados. Caja en madera con acabado verde vibrante y letras 3D.</p>
+                    <div class="product-footer">
+                        <span class="product-tag">Juego de Dados</span>
+                        <a href="https://wa.me/573012159802?text=Hola!%20Me%20interesa%20Pinche%207" target="_blank" class="product-btn">Consultar</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- La Cucaracha Extremo -->
+            <div class="product-card" data-category="dados">
+                <div class="product-image-container">
+                    <img src="img/productos/cucaracha.jpg" alt="La Cucaracha Extremo" class="product-image" loading="lazy">
+                    <img src="img/productos/cucaracha-2.jpg" alt="La Cucaracha Extremo vista lateral" class="product-image-hover" loading="lazy">
+                </div>
+                <div class="product-info">
+                    <h3 class="product-name">La Cucaracha Extremo</h3>
+                    <p class="product-desc">Juego de integracion con dados. Desarma la cucaracha pieza por pieza. Caja en madera con instrucciones.</p>
+                    <div class="product-footer">
+                        <span class="product-tag">Juego de Dados</span>
+                        <a href="https://wa.me/573012159802?text=Hola!%20Me%20interesa%20La%20Cucaracha%20Extremo" target="_blank" class="product-btn">Consultar</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Ay Caramba Mini -->
+            <div class="product-card" data-category="dados">
+                <div class="product-image-container">
+                    <img src="img/productos/caramba-mini.jpg" alt="Ay Caramba Mini" class="product-image" loading="lazy">
+                    <img src="img/productos/caramba-grande.jpg" alt="Ay Caramba Grande" class="product-image-hover" loading="lazy">
+                </div>
+                <div class="product-info">
+                    <h3 class="product-name">Ay Caramba!</h3>
+                    <p class="product-desc">Juego de dados con tablero colorido de 4 zonas. Disponible en version mini y grande en madera fina.</p>
+                    <div class="product-footer">
+                        <span class="product-tag">Juego de Dados</span>
+                        <a href="https://wa.me/573012159802?text=Hola!%20Me%20interesa%20Ay%20Caramba" target="_blank" class="product-btn">Consultar</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- CDI -->
+            <div class="product-card" data-category="dados">
+                <div class="product-image-container">
+                    <img src="img/productos/cdi.jpg" alt="Centro Derecha Izquierda" class="product-image" loading="lazy">
+                    <img src="img/productos/cdi-2.jpg" alt="Centro Derecha Izquierda vista 2" class="product-image-hover" loading="lazy">
+                </div>
+                <div class="product-info">
+                    <h3 class="product-name">Centro Derecha Izquierda</h3>
+                    <p class="product-desc">Juego de dados impreso en 3D con letras C, D, I. Compacto, portatil y divertido para grupos.</p>
+                    <div class="product-footer">
+                        <span class="product-tag">Juego de Dados</span>
+                        <a href="https://wa.me/573012159802?text=Hola!%20Me%20interesa%20Centro%20Derecha%20Izquierda" target="_blank" class="product-btn">Consultar</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Squid Game -->
+            <div class="product-card" data-category="dados">
+                <div class="product-image-container">
+                    <img src="img/productos/squid-game.jpg" alt="Squid Game" class="product-image" loading="lazy">
+                    <img src="img/productos/squid-game-2.jpg" alt="Squid Game vista 2" class="product-image-hover" loading="lazy">
+                </div>
+                <div class="product-info">
+                    <h3 class="product-name">Squid Game</h3>
+                    <p class="product-desc">Juego inspirado en la serie. Fichas coloridas con formas geometricas impresas en 3D. Dos presentaciones.</p>
+                    <div class="product-footer">
+                        <span class="product-tag">Juego de Dados</span>
+                        <a href="https://wa.me/573012159802?text=Hola!%20Me%20interesa%20Squid%20Game" target="_blank" class="product-btn">Consultar</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Domino -->
+            <div class="product-card" data-category="mesa">
+                <div class="product-image-container">
+                    <img src="img/productos/domino.jpg" alt="Domino" class="product-image" loading="lazy">
+                    <img src="img/productos/domino-2.jpg" alt="Domino vista 2" class="product-image-hover" loading="lazy">
+                </div>
+                <div class="product-info">
+                    <h3 class="product-name">Domino Double Six</h3>
+                    <p class="product-desc">Domino profesional de 28 fichas con puntos de colores en estuche metalico premium.</p>
+                    <div class="product-footer">
+                        <span class="product-tag">Juego de Mesa</span>
+                        <a href="https://wa.me/573012159802?text=Hola!%20Me%20interesa%20el%20Domino" target="_blank" class="product-btn">Consultar</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Ajedrez -->
+            <div class="product-card" data-category="mesa">
+                <div class="product-image-container">
+                    <img src="img/productos/ajedrez.jpg" alt="Ajedrez" class="product-image" loading="lazy">
+                    <img src="img/productos/ajedrez-2.jpg" alt="Ajedrez vista lateral" class="product-image-hover" loading="lazy">
+                </div>
+                <div class="product-info">
+                    <h3 class="product-name">Ajedrez</h3>
+                    <p class="product-desc">Tablero de ajedrez plegable en madera maciza con acabado clasico. Incluye piezas completas.</p>
+                    <div class="product-footer">
+                        <span class="product-tag">Juego de Mesa</span>
+                        <a href="https://wa.me/573012159802?text=Hola!%20Me%20interesa%20el%20Ajedrez" target="_blank" class="product-btn">Consultar</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Guayabita -->
+            <div class="product-card" data-category="destreza">
+                <div class="product-image-container">
+                    <img src="img/productos/guayabita.jpg" alt="Guayabita" class="product-image" loading="lazy">
+                    <img src="img/productos/guayabita-2.jpg" alt="Guayabita vista lateral" class="product-image-hover" loading="lazy">
+                </div>
+                <div class="product-info">
+                    <h3 class="product-name">Guayabita</h3>
+                    <p class="product-desc">Juego tradicional colombiano en MDF cortado laser. Tablero semicircular con 12 hoyos numerados.</p>
+                    <div class="product-footer">
+                        <span class="product-tag">Destreza</span>
+                        <a href="https://wa.me/573012159802?text=Hola!%20Me%20interesa%20la%20Guayabita" target="_blank" class="product-btn">Consultar</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Por que siempre yo -->
+            <div class="product-card" data-category="destreza">
+                <div class="product-image-container">
+                    <img src="img/productos/por-que-siempre-yo.jpg" alt="Por Que Siempre Yo" class="product-image" loading="lazy">
+                    <img src="img/productos/por-que-siempre-yo-2.jpg" alt="Por Que Siempre Yo vista 2" class="product-image-hover" loading="lazy">
+                </div>
+                <div class="product-info">
+                    <h3 class="product-name">Por Que Siempre Yo?</h3>
+                    <p class="product-desc">Juego de punteria con canicas. Tablero rojo en MDF con hoyos y bolsa de canicas incluida.</p>
+                    <div class="product-footer">
+                        <span class="product-tag">Destreza</span>
+                        <a href="https://wa.me/573012159802?text=Hola!%20Me%20interesa%20Por%20Que%20Siempre%20Yo" target="_blank" class="product-btn">Consultar</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Pilo -->
+            <div class="product-card" data-category="mesa">
+                <div class="product-image-container">
+                    <img src="img/productos/pilo.jpg" alt="Pilo" class="product-image" loading="lazy">
+                    <img src="img/productos/pilo-2.jpg" alt="Pilo contenido" class="product-image-hover" loading="lazy">
+                </div>
+                <div class="product-info">
+                    <h3 class="product-name">Pilo</h3>
+                    <p class="product-desc">Juego de integracion para estimular memoria, agilidad mental y percepcion visual. Estuche portatil.</p>
+                    <div class="product-footer">
+                        <span class="product-tag">Juego de Mesa</span>
+                        <a href="https://wa.me/573012159802?text=Hola!%20Me%20interesa%20Pilo" target="_blank" class="product-btn">Consultar</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Wall-E -->
+            <div class="product-card" data-category="decorativo">
+                <div class="product-image-container">
+                    <img src="img/productos/wall-e.jpg" alt="Caja Decorativa Wall-E" class="product-image" loading="lazy">
+                    <img src="img/productos/wall-e-2.jpg" alt="Caja Decorativa Wall-E vista lateral" class="product-image-hover" loading="lazy">
+                </div>
+                <div class="product-info">
+                    <h3 class="product-name">Caja Decorativa Wall-E</h3>
+                    <p class="product-desc">Hermosa caja decorativa en MDF con impresion de Wall-E. Perfecta para regalo o decoracion.</p>
+                    <div class="product-footer">
+                        <span class="product-tag">Decorativo</span>
+                        <a href="https://wa.me/573012159802?text=Hola!%20Me%20interesa%20la%20Caja%20Wall-E" target="_blank" class="product-btn">Consultar</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Torre Eiffel -->
+            <div class="product-card" data-category="decorativo">
+                <div class="product-image-container">
+                    <img src="img/productos/torre-eiffel.jpg" alt="Torre Eiffel" class="product-image" loading="lazy">
+                    <img src="img/productos/torre-eiffel-2.jpg" alt="Torre Eiffel vista lateral" class="product-image-hover" loading="lazy">
+                </div>
+                <div class="product-info">
+                    <h3 class="product-name">Torre Eiffel</h3>
+                    <p class="product-desc">Maqueta a escala de la Torre Eiffel en MDF cortado laser. Pieza decorativa de alta precision.</p>
+                    <div class="product-footer">
+                        <span class="product-tag">Decorativo</span>
+                        <a href="https://wa.me/573012159802?text=Hola!%20Me%20interesa%20la%20Torre%20Eiffel" target="_blank" class="product-btn">Consultar</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="nosotros">
+        <div class="about-container">
+            <div class="about-content">
+                <span class="section-tag">QUIENES SOMOS</span>
+                <h2 class="section-title">Somos Fabricantes</h2>
+                <p class="about-text">En <strong>Didacticos Caldas</strong> fabricamos juegos de mesa artesanales con materiales de alta calidad. Desde Manizales, Caldas, llevamos la magia de la diversion a hogares, colegios y empresas de todo Colombia.</p>
+                <p class="about-text">Utilizamos madera MDF, corte laser e impresion 3D para crear productos unicos que combinan tradicion y tecnologia.</p>
+                <div class="about-stats">
+                    <div class="stat">
+                        <span class="stat-number">16+</span>
+                        <span class="stat-label">Productos</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number">100%</span>
+                        <span class="stat-label">Artesanal</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number">MDF</span>
+                        <span class="stat-label">& Madera</span>
+                    </div>
+                </div>
+            </div>
+            <div class="about-features">
+                <div class="feature">
+                    <div class="feature-icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg>
+                    </div>
+                    <h4>Fabricacion Propia</h4>
+                    <p>Cada juego es fabricado en nuestro taller con atencion al detalle.</p>
+                </div>
+                <div class="feature">
+                    <div class="feature-icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+                    </div>
+                    <h4>Calidad Garantizada</h4>
+                    <p>Materiales resistentes y acabados de alta calidad en cada producto.</p>
+                </div>
+                <div class="feature">
+                    <div class="feature-icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                    </div>
+                    <h4>Hecho en Colombia</h4>
+                    <p>Orgullosamente fabricados en Manizales, Caldas.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contacto">
+        <div class="contact-container">
+            <div class="contact-info">
+                <span class="section-tag">CONTACTANOS</span>
+                <h2 class="section-title">Hablemos</h2>
+                <p class="contact-text">Escribenos para cotizaciones, pedidos al por mayor o cualquier consulta. Estamos para servirte.</p>
+                <div class="contact-details">
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                        </div>
+                        <div>
+                            <strong>Direccion</strong>
+                            <p>Calle 16 #23 - 37 Detras de la Iglesia San Antonio<br>Manizales, Caldas</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72 12.84 12.84 0 00.7 2.81 2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45 12.84 12.84 0 002.81.7A2 2 0 0122 16.92z"/></svg>
+                        </div>
+                        <div>
+                            <strong>Telefonos</strong>
+                            <p>301 215 9802 - 310 320 3614<br>Fijo: (606) 883 9570</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+                        </div>
+                        <div>
+                            <strong>Email</strong>
+                            <p>didacticoscaldasimb@gmail.com</p>
+                        </div>
+                    </div>
+                </div>
+                <a href="https://wa.me/573012159802?text=Hola!%20Quiero%20informacion%20sobre%20sus%20productos" target="_blank" class="btn btn-primary btn-large">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+                    <span>Escribenos por WhatsApp</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-brand">
+                <span class="logo-dc">DC</span>
+                <span class="footer-slogan">La Magia de la Diversion</span>
+            </div>
+            <div class="footer-links">
+                <a href="#inicio">Inicio</a>
+                <a href="#catalogo">Catalogo</a>
+                <a href="#nosotros">Nosotros</a>
+                <a href="#contacto">Contacto</a>
+            </div>
+            <p class="footer-copy">&copy; 2025 Didacticos Caldas. Todos los derechos reservados. Manizales, Colombia.</p>
+        </div>
+    </footer>
+
+    <!-- WhatsApp Float Button -->
+    <a href="https://wa.me/573012159802?text=Hola!%20Quiero%20informacion%20sobre%20sus%20productos" target="_blank" class="whatsapp-float">
+        <svg width="28" height="28" viewBox="0 0 24 24" fill="white"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+    </a>
+
+    <!-- Product Modal -->
+    <div class="modal" id="productModal">
+        <div class="modal-content">
+            <button class="modal-close" id="modalClose">&times;</button>
+            <div class="modal-body">
+                <div class="modal-gallery">
+                    <img src="" alt="" class="modal-image" id="modalImage">
+                    <div class="modal-thumbnails" id="modalThumbnails"></div>
+                </div>
+                <div class="modal-info">
+                    <h2 class="modal-title" id="modalTitle"></h2>
+                    <p class="modal-desc" id="modalDesc"></p>
+                    <a href="" target="_blank" class="btn btn-primary btn-large" id="modalWhatsApp">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+                        <span>Pedir por WhatsApp</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
